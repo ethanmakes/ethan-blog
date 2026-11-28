@@ -1,27 +1,27 @@
 {
   "site": {
     "url": "https://ethanmakes.github.io/ethan-blog",
-    "title": "Folio",
-    "description": "一个干净、快速的 Astro 博客主题。以 Markdown 写文章，构建时生成静态页面，没有数据库，也没有管理后台。",
-    "keywords": "Folio,blog,Astro,theme,博客主题",
+    "title": "Ethan",
+    "description": "Ethan 的个人博客。记录下班后折腾的东西：工具、视频、代码，和一些纯粹好玩的事。文章都是 Markdown，没有数据库，没有后台。",
+    "keywords": "Ethan,博客,折腾,工具,视频",
     "lang": "zh-CN",
     "favicon": "/logo.avif",
     "appleTouchIcon": "/apple-touch-icon.png",
     "ogImage": "/og-image.png"
   },
   "author": {
-    "name": "Folio",
+    "name": "Ethan",
     "twitterId": "",
     "avatar": "/logo.avif"
   },
   "hero": {
-    "name": "Folio",
-    "bio": "Folio 是一个干净、快速的 Astro 博客主题。以 Markdown 写文章，构建时生成静态页面，没有数据库，也没有管理后台。适合想拥有一块自己的地方、安静而长期地写字的人。",
+    "name": "Ethan",
+    "bio": "白天写前端，下班折腾。这里记我和 AI 搭子一起做的东西：小工具、视频、一门自己发明的剪辑语言，还有踩过的坑。不教课，只分享过程和结果。",
     "socials": [
       {
         "name": "Github",
         "icon": "icon-github",
-        "url": "https://github.com/ethanmakes/astro-folio",
+        "url": "https://github.com/ethanmakes",
         "color": "rgb(24, 23, 23)"
       }
     ]
