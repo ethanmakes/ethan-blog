@@ -1,6 +1,6 @@
 {
   "site": {
-    "url": "https://ethanmakes.github.io/astro-folio",
+    "url": "https://ethanmakes.github.io/ethan-blog",
     "title": "Folio",
     "description": "一个干净、快速的 Astro 博客主题。以 Markdown 写文章，构建时生成静态页面，没有数据库，也没有管理后台。",
     "keywords": "Folio,blog,Astro,theme,博客主题",
